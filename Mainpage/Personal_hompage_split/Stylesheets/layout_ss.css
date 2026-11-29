@@ -74,7 +74,7 @@ background-image: url('../Images/Draw.png');}
     padding: 10px;
     box-sizing: border-box;
     width: 100%;
-    min-height: 100vh;      /* gives the columns room to stretch to the bottom */
+    min-height: 100vh;
     position: relative;
 }
 
@@ -95,7 +95,7 @@ background-image: url('../Images/Draw.png');}
 
 .box-img {
     aspect-ratio: 3 / 5;
-    flex: 0 0 auto;         /* was 1 1 0: the image keeps its own size */
+    flex: 0 0 auto;
     background-size: cover;
     background-position: center;
     box-sizing: border-box;

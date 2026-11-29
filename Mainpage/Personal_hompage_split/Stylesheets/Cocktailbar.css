@@ -18,7 +18,7 @@ aside{
     text-align: center;
     padding: 15px;
     box-sizing: border-box;
-    background-image: url(../Split_personal_page/Images/cocktail.gif);
+    background-image: url(../Images/cocktail.gif);
     background-position: top;
     background-repeat: repeat-x;
 }
@@ -44,7 +44,7 @@ article h2{
 }
 div#content article div{
     background-color: rgb(167, 206, 206);
-    background-image: url(../Split_personal_page/Images/background.gif);
+    background-image: url(../Images/background.gif);
     background-repeat: no-repeat;
     position: relative;
     border: 2px dotted white;

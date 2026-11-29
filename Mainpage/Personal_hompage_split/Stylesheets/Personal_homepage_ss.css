@@ -1,5 +1,5 @@
 body {
-    background-image: url('Images/Japan.png') ;
+    background-image: url('../Images/Japan.png') ;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;

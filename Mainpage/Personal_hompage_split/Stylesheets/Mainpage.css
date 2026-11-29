@@ -1,7 +1,7 @@
 
  a:visited {color : white;}
  body {
-     background-image: url('Personal_hompage_split/Split_personal_page/Images/img_1.png');
+     background-image: url('../Images/img_1.png');
      background-size: cover;
      background-position: center;
      background-repeat: no-repeat;

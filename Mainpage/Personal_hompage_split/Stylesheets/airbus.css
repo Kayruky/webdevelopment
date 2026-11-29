@@ -1,0 +1,108 @@
+body{
+    padding: 0;
+    width: 95%;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    height: 200px;
+    background-image: url(../Images/images/bgsky3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+header p{
+    color: darkblue;
+    text-align: center;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+}
+#top-titel{
+    font-size: 300%;
+    font-style: italic;
+    margin: 0;
+}
+#onder-titel{
+    font-size: 240%;
+}
+header img {
+    position: absolute;
+    bottom: 60px;
+    right: 250px;
+    margin: 0;
+    z-index: 2;
+}
+aside{
+    border: 1px solid #999999;
+    background-color: #dddddd;
+    width:25%;
+    float: right;
+    box-sizing: border-box;
+    margin: 0;
+}
+aside p{
+    color: #666666;
+    font-size: 90%;
+    margin: 0 10px 0;
+}
+aside h3{
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+}
+main{
+    width: 75%;
+    box-sizing: border-box;
+}
+main > div{
+    float: left;
+    box-sizing: border-box;
+}
+main>div img{
+    margin: 20px 20px 0 20px;
+}
+main article{
+    margin: 20px 30px 20px 0;
+    overflow: hidden;
+    text-align:justify;
+}
+main article p span{
+    font-style: italic;
+    font-weight: bold;
+    color: blue;
+}
+main figure{
+    background-color: #999999;
+    margin: 0;
+    padding: 20px;
+}
+main figure div{
+    display: inline-block;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px dotted #999999;
+    padding: 10px;
+    margin: 10px;
+}
+section{
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+section div{
+    display: inline-block;
+    margin-left: 120px;
+}
+section a{
+    color: white;
+}
+section a:hover{
+    color: red;
+}
+footer{
+    text-align: center;
+    background-color: white;
+    color: black;
+}
