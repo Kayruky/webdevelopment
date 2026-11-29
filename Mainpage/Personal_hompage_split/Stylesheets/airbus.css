@@ -73,18 +73,28 @@ main article p span{
     font-weight: bold;
     color: blue;
 }
-main figure{
+main figure {
     background-color: #999999;
     margin: 0;
-    padding: 20px;
+    padding: 10px;
+    overflow: hidden;
 }
-main figure div{
-    display: inline-block;
+
+main figure div {
+    float: left;
+    width: 33.333%;
+        box-sizing: border-box;
+    padding: 10px;
+}
+
+main figure img {
+    width: 100%;
+    height: auto;
+    display: block;
     box-sizing: border-box;
     background-color: white;
     border: 1px dotted #999999;
     padding: 10px;
-    margin: 10px;
 }
 section{
     background-color: #666666;
