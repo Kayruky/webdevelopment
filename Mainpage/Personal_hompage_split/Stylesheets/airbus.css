@@ -83,7 +83,7 @@ main figure {
 main figure div {
     float: left;
     width: 33.333%;
-        box-sizing: border-box;
+    box-sizing: border-box;
     padding: 10px;
 }
 
