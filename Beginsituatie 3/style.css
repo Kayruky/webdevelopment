@@ -15,7 +15,9 @@ body {
   margin: 0;
 
   /* zorg dat section-block in het midden komt */
-
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 
@@ -29,13 +31,16 @@ body {
   max-inline-size: 350px;
 
  /* tip: gebruik flex-direction"  */
-
-
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
 }
 
 .card .profile-picture-wrapper {
   order: -1;
   margin-block-start: 4.5em;
+  display: flex;
 }
 
 .card header {
@@ -62,8 +67,8 @@ body {
   inline-size: 100%;
   padding: 2em;
 /* zorg dat de statistische gegevens horizontaal komen */
-
-
+display: flex;
+justify-content: space-evenly;
 }
 
 .stats {
